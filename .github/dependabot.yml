@@ -18,3 +18,8 @@ updates:
       dependencies:
         patterns:
           - "*"
+
+  - package-ecosystem: rust-toolchain
+    directory: /
+    schedule:
+      interval: monthly
